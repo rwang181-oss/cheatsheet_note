@@ -1,0 +1,7 @@
+interface:
+  display_name: "Cheatsheet Note"
+  short_description: "Bilingual lecture notes and printable A4 exam cheatsheets"
+  icon_large: "./assets/preview.png"
+  default_prompt: "用 $cheatsheet_note 将课程资料整理成逐讲复习笔记或我指定的双面 A4 速查表。"
+policy:
+  allow_implicit_invocation: true

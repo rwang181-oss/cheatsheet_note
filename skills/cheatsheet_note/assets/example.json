@@ -1,0 +1,55 @@
+{
+  "title": "Describing a Data Set 数据描述",
+  "sections": [
+    {
+      "heading": "Center 中心位置",
+      "items": [
+        {
+          "question": "算术平均数如何计算？什么情况下容易受影响？",
+          "answer": "【计算】The arithmetic mean ([[算术平均数]]) is the sum of the observations divided by their count. For 2, 3, 4 and 7 minutes, the mean is 16 / 4 = 4 minutes. 【极端值】A single large observation can move the mean substantially because each value enters the sum.",
+          "priority": "high"
+        },
+        {
+          "question": "中位数如何确定？有偶数个观测值时如何处理？",
+          "answer": "【排序】The median ([[中位数]]) is the central value after the observations are sorted. 【偶数个观测值】For an even count, average the two middle values. The ordered times 2, 3, 4 and 7 minutes have a median of 3.5 minutes.",
+          "priority": "high"
+        },
+        {
+          "question": "什么时候使用加权平均数？分母是什么？",
+          "answer": "【用途】Use a weighted mean ([[加权平均数]]) when observations represent different counts or have specified relative weights. 【分母】Divide the sum of the weighted values by the sum of the weights. The weights need not add up to one.",
+          "priority": "high"
+        },
+        {
+          "question": "众数能描述哪类数据？如果有并列最多项呢？",
+          "answer": "【定义】A mode ([[众数]]) is a value with the greatest frequency. It works for category labels such as colors as well as for numerical data. 【并列】Report tied modes when several values share the highest count.",
+          "priority": "secondary"
+        }
+      ]
+    },
+    {
+      "heading": "Spread and scale 离散程度与尺度",
+      "items": [
+        {
+          "question": "极差如何计算？它能否说明中间数据的分布？",
+          "answer": "【计算】The range ([[极差]]) is the maximum minus the minimum. The range of 2, 3, 4 and 7 minutes is 5 minutes. 【限制】Only the endpoints enter the calculation, so different distributions can share one range.",
+          "priority": "high"
+        },
+        {
+          "question": "如何计算样本方差？为什么平方偏差？",
+          "answer": "【步骤】For sample variance ([[样本方差]]), subtract the sample mean from each observation, square the deviations, add them and divide by n − 1 for n greater than one. 【平方】Squaring prevents positive and negative deviations from cancelling and gives larger deviations more weight.",
+          "priority": "high"
+        },
+        {
+          "question": "标准差的单位是什么？如何从方差得到标准差？",
+          "answer": "【计算】The standard deviation ([[标准差]]) is the nonnegative square root of the variance. 【单位】A variance measured in squared minutes gives a standard deviation in minutes, the original measurement unit.",
+          "priority": "high"
+        },
+        {
+          "question": "z 分数的符号和数值分别代表什么？何时无法计算？",
+          "answer": "【含义】A z score ([[标准分数]]) expresses the signed distance from the mean in standard deviation units. A value with z = −2 lies two standard deviations below the mean. 【条件】The standard deviation used in the denominator must be positive.",
+          "priority": "secondary"
+        }
+      ]
+    }
+  ]
+}

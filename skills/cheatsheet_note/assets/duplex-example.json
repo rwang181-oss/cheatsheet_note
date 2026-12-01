@@ -1,0 +1,424 @@
+{
+  "title": "Descriptive Statistics 数据描述",
+  "sections": {
+    "C": "Center and counts 中心与频数",
+    "S": "Spread and scale 离散程度与尺度",
+    "F": "Formula Bank 公式",
+    "E": "Worked Examples 计算例题"
+  },
+  "core_terms": [
+    "arithmetic mean",
+    "sample variance"
+  ],
+  "logic_terms": [
+    "must",
+    "at least",
+    "positive standard deviation"
+  ],
+  "case_terms": [
+    "Four trips",
+    "Three trips"
+  ],
+  "items": [
+    {
+      "id": "C01",
+      "kind": "concept",
+      "side": "front",
+      "section": "C",
+      "title": "Observations",
+      "zh": "每个观测对应一个记录单位。",
+      "en": [
+        "An observation records a value for a defined unit, such as the travel time of one trip.",
+        "State the units and count observations before summarizing them."
+      ],
+      "priority": "normal"
+    },
+    {
+      "id": "C02",
+      "kind": "concept",
+      "side": "front",
+      "section": "C",
+      "title": "Frequency",
+      "zh": "频数是某个值出现的次数。",
+      "en": [
+        "A frequency counts observations with a particular value or label.",
+        "The sum of the frequencies equals the number of observations when each observation belongs to exactly one category."
+      ],
+      "priority": "normal"
+    },
+    {
+      "id": "C03",
+      "kind": "concept",
+      "side": "front",
+      "section": "C",
+      "title": "Arithmetic mean",
+      "zh": "平均数用总和除以个数。",
+      "en": [
+        "The arithmetic mean balances the signed deviations of a numerical data set.",
+        "A single unusually large value can raise the mean even when all other values remain fixed."
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "C04",
+      "kind": "concept",
+      "side": "front",
+      "section": "C",
+      "title": "Median",
+      "zh": "排序后取中间位置。",
+      "en": [
+        "The median divides an ordered numerical data set at its middle.",
+        "For an even number of values, take the mean of the two middle observations."
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "C05",
+      "kind": "concept",
+      "side": "front",
+      "section": "C",
+      "title": "Mode",
+      "zh": "众数对应最高频数。",
+      "en": [
+        "A mode is a most frequent value and can describe named categories.",
+        "If red and blue both occur three times and all other colors occur less often, red and blue are both modes."
+      ],
+      "priority": "normal"
+    },
+    {
+      "id": "C06",
+      "kind": "concept",
+      "side": "front",
+      "section": "C",
+      "title": "Weighted mean",
+      "zh": "不同观测按权重合成。",
+      "en": [
+        "A weighted mean allows one value to represent several observations.",
+        "When combining two group means, use the corresponding group sizes if the goal is the mean of all individuals."
+      ],
+      "priority": "normal"
+    },
+    {
+      "id": "C07",
+      "kind": "concept",
+      "side": "front",
+      "section": "S",
+      "title": "Range",
+      "zh": "最大值与最小值之差。",
+      "en": [
+        "The range measures the total distance from the smallest to the largest value.",
+        "Because it only uses two observations, it says little about how the remaining values are arranged."
+      ],
+      "priority": "normal"
+    },
+    {
+      "id": "C08",
+      "kind": "concept",
+      "side": "front",
+      "section": "S",
+      "title": "Deviation",
+      "zh": "偏差保留方向和原单位。",
+      "en": [
+        "A deviation is an observation minus the chosen center.",
+        "Deviations from the arithmetic mean sum to zero in exact arithmetic, even when the observations are widely spread."
+      ],
+      "priority": "normal"
+    },
+    {
+      "id": "C09",
+      "kind": "concept",
+      "side": "front",
+      "section": "S",
+      "title": "Sample variance",
+      "zh": "样本平方偏差和除以样本数减一。",
+      "en": [
+        "Sample variance measures spread using squared deviations from the sample mean.",
+        "For independent observations from one distribution with finite variance, dividing by n minus one gives an unbiased estimate of the population variance."
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "C10",
+      "kind": "concept",
+      "side": "front",
+      "section": "S",
+      "title": "Standard deviation",
+      "zh": "标准差把离散程度换回原单位。",
+      "en": [
+        "The standard deviation is the nonnegative square root of the variance.",
+        "It is zero when all observations have the same numerical value."
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "C11",
+      "kind": "concept",
+      "side": "front",
+      "section": "S",
+      "title": "Standard score",
+      "zh": "以标准差为单位衡量相对位置。",
+      "en": [
+        "A standard score gives the signed distance from a chosen mean in units of the corresponding standard deviation.",
+        "Its sign records which side of the mean contains the observation."
+      ],
+      "priority": "normal"
+    },
+    {
+      "id": "C12",
+      "kind": "concept",
+      "side": "front",
+      "section": "S",
+      "title": "Unit conversion",
+      "zh": "换单位会同时改变中心与离散程度。",
+      "en": [
+        "Multiplying every value by a positive conversion factor multiplies the mean and the standard deviation by that factor.",
+        "The variance changes by the square of the factor."
+      ],
+      "priority": "normal"
+    },
+    {
+      "id": "F01",
+      "kind": "formula",
+      "side": "back",
+      "section": "F",
+      "title": "Relative frequency",
+      "answer": "[[F:freq]]. Here k counts the observations in one category and n is the positive total count. Multiply p by 100 to give a percentage.",
+      "priority": "core"
+    },
+    {
+      "id": "F02",
+      "kind": "formula",
+      "side": "back",
+      "section": "F",
+      "title": "Arithmetic mean",
+      "answer": "[[F:mean]]. S is the sum of all n observations. Use the same physical unit for every term before adding them.",
+      "priority": "core"
+    },
+    {
+      "id": "F03",
+      "kind": "formula",
+      "side": "back",
+      "section": "F",
+      "title": "Weighted mean",
+      "answer": "[[F:weight]]. For two group means x1 and x2, use the respective group counts as the weights. The sum of the weights must be positive.",
+      "priority": "core"
+    },
+    {
+      "id": "F04",
+      "kind": "formula",
+      "side": "back",
+      "section": "F",
+      "title": "Range",
+      "answer": "[[F:range]]. Subtract the smallest observation from the largest. The answer has the same unit as the observations.",
+      "priority": "core"
+    },
+    {
+      "id": "F05",
+      "kind": "formula",
+      "side": "back",
+      "section": "F",
+      "title": "Deviation",
+      "answer": "[[F:dev]]. Subtract the data set mean m from the observation x. A value below the mean has a negative deviation.",
+      "priority": "core"
+    },
+    {
+      "id": "F06",
+      "kind": "formula",
+      "side": "back",
+      "section": "F",
+      "title": "Sample variance",
+      "answer": "[[F:variance]]. D is the sum of the squared deviations from the sample mean. This expression requires at least two observations.",
+      "priority": "core"
+    },
+    {
+      "id": "F07",
+      "kind": "formula",
+      "side": "back",
+      "section": "F",
+      "title": "Standard deviation",
+      "answer": "[[F:sd]]. Take the nonnegative square root of the sample variance v. Retain the unrounded variance until the final step.",
+      "priority": "core"
+    },
+    {
+      "id": "F08",
+      "kind": "formula",
+      "side": "back",
+      "section": "F",
+      "title": "Standard score",
+      "answer": "[[F:z]]. Use a mean m and a positive standard deviation s from the same reference data. The final ratio has no unit.",
+      "priority": "core"
+    },
+    {
+      "id": "E01",
+      "kind": "example",
+      "side": "back",
+      "section": "E",
+      "title": "Typical trip time",
+      "answer": "Four trips take 2, 3, 4 and 7 minutes. Their sum is 16 minutes, so the mean is 16 / 4 = 4 minutes. The two middle times are 3 and 4 minutes, so the median is 3.5 minutes.",
+      "priority": "case"
+    },
+    {
+      "id": "E02",
+      "kind": "example",
+      "side": "back",
+      "section": "E",
+      "title": "An unusually long trip",
+      "answer": "Replace the 7-minute trip with a 27-minute trip. The new total is 36 minutes, so the mean rises from 4 to 9 minutes. The two middle values stay at 3 and 4, leaving the median at 3.5 minutes.",
+      "priority": "case"
+    },
+    {
+      "id": "E03",
+      "kind": "example",
+      "side": "back",
+      "section": "E",
+      "title": "Combining two groups",
+      "answer": "Three trips average 4 minutes and two trips average 9 minutes. The total is 3 × 4 + 2 × 9 = 30 minutes. Dividing by all five trips gives 6 minutes per trip.",
+      "priority": "case"
+    },
+    {
+      "id": "E04",
+      "kind": "example",
+      "side": "back",
+      "section": "E",
+      "title": "Measuring spread",
+      "answer": "For 2, 4 and 6 minutes, the mean is 4 minutes and the deviations are −2, 0 and 2 minutes. The squared deviations sum to 8. Dividing by 2 gives a sample variance of 4 square minutes and a sample standard deviation of 2 minutes.",
+      "priority": "case"
+    },
+    {
+      "id": "E05",
+      "kind": "example",
+      "side": "back",
+      "section": "E",
+      "title": "Comparing observations",
+      "answer": "A trip takes 7 minutes in a group with mean 5 minutes and standard deviation 0.5 minute. Subtract 5, then divide the difference of 2 minutes by 0.5 minute. The score of 4 places this trip four standard deviations above the group mean.",
+      "priority": "case"
+    },
+    {
+      "id": "E06",
+      "kind": "example",
+      "side": "back",
+      "section": "E",
+      "title": "Converting units",
+      "answer": "A sample has a mean of 2 minutes and a standard deviation of 0.5 minute. Multiplication by 60 converts these to 120 and 30 seconds. The variance changes from 0.25 square minute to 900 square seconds.",
+      "priority": "case"
+    }
+  ],
+  "formulas": {
+    "freq": {
+      "runs": [
+        {
+          "text": "p = k / n"
+        }
+      ],
+      "plain_text": "p = k / n"
+    },
+    "mean": {
+      "runs": [
+        {
+          "text": "m = S / n"
+        }
+      ],
+      "plain_text": "m = S / n"
+    },
+    "weight": {
+      "runs": [
+        {
+          "text": "m = (w"
+        },
+        {
+          "text": "1",
+          "subscript": true
+        },
+        {
+          "text": " x"
+        },
+        {
+          "text": "1",
+          "subscript": true
+        },
+        {
+          "text": " + w"
+        },
+        {
+          "text": "2",
+          "subscript": true
+        },
+        {
+          "text": " x"
+        },
+        {
+          "text": "2",
+          "subscript": true
+        },
+        {
+          "text": ") / (w"
+        },
+        {
+          "text": "1",
+          "subscript": true
+        },
+        {
+          "text": " + w"
+        },
+        {
+          "text": "2",
+          "subscript": true
+        },
+        {
+          "text": ")"
+        }
+      ],
+      "plain_text": "m = (w1 x1 + w2 x2) / (w1 + w2)"
+    },
+    "range": {
+      "runs": [
+        {
+          "text": "R = max(x) − min(x)"
+        }
+      ],
+      "plain_text": "R = max(x) − min(x)"
+    },
+    "dev": {
+      "runs": [
+        {
+          "text": "d = x − m"
+        }
+      ],
+      "plain_text": "d = x − m"
+    },
+    "variance": {
+      "runs": [
+        {
+          "text": "v = D / (n − 1)"
+        }
+      ],
+      "plain_text": "v = D / (n − 1)"
+    },
+    "sd": {
+      "runs": [
+        {
+          "text": "s = √v"
+        }
+      ],
+      "plain_text": "s = √v"
+    },
+    "z": {
+      "runs": [
+        {
+          "text": "z = (x − m) / s"
+        }
+      ],
+      "plain_text": "z = (x − m) / s"
+    }
+  },
+  "layout": {
+    "front": {
+      "font": 15.0,
+      "line": 19.5
+    },
+    "back": {
+      "font": 16.0,
+      "line": 23.0
+    }
+  }
+}
